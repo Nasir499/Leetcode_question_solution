@@ -149,6 +149,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3356-zero-array-transformation-ii](https://github.com/Nasir499/Leetcode_question_solution/tree/main/3356-zero-array-transformation-ii/) | Medium |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Nasir499/Leetcode_question_solution/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3439-reschedule-meetings-for-maximum-free-time-i](https://github.com/Nasir499/Leetcode_question_solution/tree/main/3439-reschedule-meetings-for-maximum-free-time-i/) | Medium |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Nasir499/Leetcode_question_solution/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Nasir499/Leetcode_question_solution/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/Nasir499/Leetcode_question_solution/tree/main/3633-earliest-finish-time-for-land-and-water-rides-i/) | Easy |
 | [3665-twisted-mirror-path-count](https://github.com/Nasir499/Leetcode_question_solution/tree/main/3665-twisted-mirror-path-count/) | Medium |
@@ -537,6 +538,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/Nasir499/Leetcode_question_solution/tree/main/1653-minimum-deletions-to-make-string-balanced/) | Medium |
 | [1871-jump-game-vii](https://github.com/Nasir499/Leetcode_question_solution/tree/main/1871-jump-game-vii/) | Medium |
 | [1900-the-earliest-and-latest-rounds-where-players-compete](https://github.com/Nasir499/Leetcode_question_solution/tree/main/1900-the-earliest-and-latest-rounds-where-players-compete/) | Hard |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Nasir499/Leetcode_question_solution/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3665-twisted-mirror-path-count](https://github.com/Nasir499/Leetcode_question_solution/tree/main/3665-twisted-mirror-path-count/) | Medium |
 | [3699-number-of-zigzag-arrays-i](https://github.com/Nasir499/Leetcode_question_solution/tree/main/3699-number-of-zigzag-arrays-i/) | Hard |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/Nasir499/Leetcode_question_solution/tree/main/3751-total-waviness-of-numbers-in-range-i/) | Medium |
@@ -710,6 +712,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3312-sorted-gcd-pair-queries](https://github.com/Nasir499/Leetcode_question_solution/tree/main/3312-sorted-gcd-pair-queries/) | Hard |
 | [3355-zero-array-transformation-i](https://github.com/Nasir499/Leetcode_question_solution/tree/main/3355-zero-array-transformation-i/) | Medium |
 | [3356-zero-array-transformation-ii](https://github.com/Nasir499/Leetcode_question_solution/tree/main/3356-zero-array-transformation-ii/) | Medium |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Nasir499/Leetcode_question_solution/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3699-number-of-zigzag-arrays-i](https://github.com/Nasir499/Leetcode_question_solution/tree/main/3699-number-of-zigzag-arrays-i/) | Hard |
 ## Stack
 | Problem Name | Difficulty |
@@ -915,4 +918,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0836-rectangle-overlap](https://github.com/Nasir499/Leetcode_question_solution/tree/main/0836-rectangle-overlap/) | Easy |
+## Li Chao Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Nasir499/Leetcode_question_solution/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 <!---LeetCode Topics End-->
