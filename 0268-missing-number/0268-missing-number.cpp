@@ -1,10 +1,8 @@
 class Solution {
 public:
     int missingNumber(vector<int>& nums) {
-        int y = 0,n=nums.size();
-        for(int x:nums){
-            y += x;
-        }
-        return n*(n+1)/2-y;
+       int n = nums.size();
+       int sum = n*(n+1)/2;
+       return sum - accumulate(nums.begin(),nums.end(),0);
     }
 };
