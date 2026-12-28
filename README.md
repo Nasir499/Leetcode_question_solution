@@ -167,6 +167,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Nasir499/Leetcode_question_solution/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/Nasir499/Leetcode_question_solution/tree/main/3886-sum-of-sortable-integers/) | Hard |
 | [3909-compare-sums-of-bitonic-parts](https://github.com/Nasir499/Leetcode_question_solution/tree/main/3909-compare-sums-of-bitonic-parts/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Nasir499/Leetcode_question_solution/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -746,6 +747,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3356-zero-array-transformation-ii](https://github.com/Nasir499/Leetcode_question_solution/tree/main/3356-zero-array-transformation-ii/) | Medium |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Nasir499/Leetcode_question_solution/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3699-number-of-zigzag-arrays-i](https://github.com/Nasir499/Leetcode_question_solution/tree/main/3699-number-of-zigzag-arrays-i/) | Hard |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Nasir499/Leetcode_question_solution/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
